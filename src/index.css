@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans", sans-serif;
+
+  --color-background: #FAFAF8;
+
+  --color-primary: #2D6A4F;
+  --color-primary-hover: #1B4332;
+
+  --color-secondary: #D8F3DC;
+
+  --color-accent: #B7E4C7;
+}
+
+@layer base {
+  body {
+    @apply bg-background text-neutral-800 font-sans antialiased;
+  }
+}
